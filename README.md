@@ -1,22 +1,29 @@
+<!-- Dépôt à créer : thorfinn2/thorfinn2 (public par nature). Ne rien publier tant que les 4 labos ne sont pas prêts. -->
 # Void Lark
 
-Étudiant en **Bachelor Cyber & Réseaux** (BTS CIEL), **CCNA en préparation** (examen pas encore passé). Je cherche une **alternance ou un stage en réseaux et cybersécurité**.
+Réseaux · Cloud · Sécurité. Je construis des labos que je sais défendre à l'oral : ce que j'ai mis en place, pourquoi, et ce que le test ne prouve pas.
 
-Je construis des laboratoires que je peux défendre à l'oral : ce que j'ai mis en place, pourquoi, et ce que le test ne prouve pas.
+Je cherche une **alternance en cybersécurité / réseaux**.
+
+**BTS CIEL** (obtenu) · **Bachelor Cyber et Réseaux** (en cours) · **CCNA** en préparation (non passé).
 
 ## Projets
 
-| Projet | Ce que c'est |
-|---|---|
-| [voidlark-cloudlab](https://github.com/thorfinn2/voidlark-cloudlab) | Réseau AWS sécurisé décrit en Terraform, exécuté sur LocalStack, vérifié par Checkov, avec une fonction Lambda qui referme un SSH ouvert ou un bucket public |
-| [voidlark-secapi](https://github.com/thorfinn2/voidlark-secapi) | API FastAPI d'outils réseau passifs (VLSM, DNS, TLS, en-têtes HTTP), protégée contre le SSRF, avec tests et analyse CodeQL |
-| [voidlark-homelab](https://github.com/thorfinn2/voidlark-homelab) | Homelab géré comme du code : politique Tailscale en moindre privilège testée en CI, durcissement Linux réversible avec Ansible, supervision Datadog |
-| [voidlark-site](https://github.com/thorfinn2/voidlark-site) | Portfolio statique en Astro, avec une politique de sécurité de contenu stricte |
+| Projet | En une phrase | Preuve |
+|---|---|---|
+| [voidlark-cloudlab](https://github.com/thorfinn2/voidlark-cloudlab) | AWS sécurisé par défaut en Terraform sur LocalStack, avec une Lambda qui referme un SSH ouvert ou un bucket public | Checkov, tflint, 15 tests, CI |
+| [voidlark-secapi](https://github.com/thorfinn2/voidlark-secapi) | API FastAPI d'outils réseau passifs (VLSM, DNS, TLS, en-têtes) avec protection anti-SSRF | 100 tests, 83 % de couverture, CodeQL |
+| [voidlark-homelab](https://github.com/thorfinn2/voidlark-homelab) | Tailscale en moindre privilège testé en CI, durcissement Ansible réversible, supervision Datadog | ACL validées en CI, ansible-lint, shellcheck |
+| [voidlark-site](https://github.com/thorfinn2/voidlark-site) | Portfolio statique Astro, sans JavaScript, CSP stricte | [voidlark.me](https://voidlark.me) |
 
-## Compétences
+Les liens des trois premiers dépôts ne doivent être activés que lorsqu'ils sont publics. Tant qu'ils sont privés, ne garder que le site.
 
-`Réseaux (IPv4/IPv6, VLAN, VLSM)` `Linux` `Terraform` `Ansible` `Python` `FastAPI` `Tailscale` `Docker` `GitHub Actions`
+## Outils
+
+`Terraform` `Ansible` `Python` `FastAPI` `Linux` `Tailscale` `Docker` `GitHub Actions` `Checkov`
 
 ## Contact
 
 Site : [voidlark.me](https://voidlark.me)
+
+Adresse professionnelle prévue : `contact@voidlark.me` (à n'afficher que lorsque la boîte existe). En attendant : issues ou profil GitHub.
